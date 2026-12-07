@@ -1,0 +1,17 @@
+.gradle/
+**/build/
+**/local.properties
+.idea/
+*.iml
+*.jks
+*.keystore
+.env*
+
+cloudflare/wrangler.toml
+cloudflare/.dev.vars*
+**/backup-launcher-*/
+*.apk
+*.aab
+*.p12
+*.pem
+*.log

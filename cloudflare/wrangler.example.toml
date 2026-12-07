@@ -1,0 +1,13 @@
+name = "adaptyourtv"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+[[d1_databases]]
+binding = "DB"
+database_name = "adaptyourtv"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+[[durable_objects.bindings]]
+name = "TV_EVENTS"
+class_name = "TVEvents"
+[[migrations]]
+tag = "tv-events-v1"
+new_sqlite_classes = ["TVEvents"]

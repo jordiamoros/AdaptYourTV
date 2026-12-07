@@ -1,0 +1,41 @@
+name: TV compatibility / Compatibilidad
+description: Report a device test without personal data
+title: "[TV] "
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Brand and model / Marca y modelo
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Android version, API, firmware
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Web, agent, CleanYourTV commit
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Test results (pass/fail/not tested)
+      description: "Installation, pairing, Home, dock, icons, wallpaper, fade, clock, Bluetooth, telemetry, backups, restore, reboot."
+    validations:
+      required: true
+  - type: textarea
+    id: problems
+    attributes:
+      label: Issues, steps, sanitized logs, recovery
+      description: "No credentials, local IP, actual server URL, IDs or personal screenshots."
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Privacy / Privacidad
+      options:
+        - label: I removed personal data and secrets.
+          required: true
